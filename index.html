@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>A Little Universe · Happy Birthday</title>
+  <meta name="theme-color" content="#29262B">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2329262B'/%3E%3Cpath d='M16 5Q16 16 27 16Q16 16 16 27Q16 16 5 16Q16 16 16 5Z' fill='%23F7F3ED'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>#loader,#gate,#player,.nav{display:none!important}</style></noscript>
+</head>
+<body class="locked">
+
+<!-- Reusable hand-drawn doodles -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 1Q12 12 23 12Q12 12 12 23Q12 12 1 12Q12 12 12 1Z" fill="currentColor"/></symbol>
+  <symbol id="bow" viewBox="0 0 120 70" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 28C44 6 8 2 10 24s36 16 50 4C76 6 112 2 110 24S74 40 60 28ZM56 33Q48 52 32 66M64 33q8 19 24 31M55 24h10v10H55Z"/></symbol>
+  <symbol id="flower" viewBox="0 0 80 130" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 40c-8-30 22-30 8-4 24-18 34 12 4 9 30 8 8 32-9 8 2 30-28 24-9-4-26 18-36-14-7-10-28-12-4-34 13 1Z"/><circle cx="40" cy="43" r="5"/>
+    <path d="M41 58q-6 34 1 70M40 98q-22-2-26-20 22 0 26 20M41 110q20-2 24-18-20 0-24 18"/></symbol>
+  <symbol id="clip" viewBox="0 0 30 80" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M5 20v44a10 10 0 0 0 20 0V14a7 7 0 0 0-14 0v46a3.5 3.5 0 0 0 7 0V22"/></symbol>
+  <symbol id="arrow" viewBox="0 0 90 50" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 8C30 0 62 10 76 38M63 34l14 6 2-16"/></symbol>
+</svg>
+
+<!-- ───────── 1. LOADING ───────── -->
+<div id="loader" class="screen night" role="status" aria-live="polite">
+  <div class="sparkfield" aria-hidden="true"></div>
+  <div class="screen-inner">
+    <div class="giftbox" aria-hidden="true"><svg class="giftbow"><use href="#bow"/></svg><i class="lid"></i><i class="box"></i></div>
+    <p class="screen-title">Preparing a little universe for you...</p>
+    <p class="screen-sub">Gathering little things worth celebrating.</p>
+    <div class="progress" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+    <p class="percent"><span id="percent">0</span>%</p>
+    <p class="hand load-note" id="loadNote">wrapping things carefully…</p>
+  </div>
+</div>
+
+<!-- ───────── Entrance ───────── -->
+<div id="gate" class="screen night" hidden>
+  <div class="sparkfield" aria-hidden="true"></div>
+  <div class="screen-inner gate-card">
+    <svg class="gate-bow" aria-hidden="true"><use href="#bow"/></svg>
+    <p class="eyebrow">one (1) delivery for the birthday human</p>
+    <h2>Well, look who's having a birthday.</h2>
+    <p class="gate-sub">A little something made especially for you.</p>
+    <button class="btn btn-light" id="enterBtn" type="button">Open Your Little Gift ✦</button>
+    <p class="hand gate-hint">psst — turn your sound on</p>
+  </div>
+</div>
+
+<!-- Contents menu -->
+<nav class="nav" aria-label="Chapters">
+  <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">Contents ✦</button>
+  <ul id="navList" hidden>
+    <li><a href="#top">The beginning</a></li><li><a href="#letter">A letter</a></li>
+    <li><a href="#wishes">Wishes</a></li>
+    <li><a href="#gallery">Gallery</a></li><li><a href="#finale">Next chapter</a></li>
+  </ul>
+</nav>
+
+<main id="site">
+<!-- ───────── 4. HERO ───────── -->
+<header class="hero" id="top">
+  <div class="sparkfield" aria-hidden="true"></div>
+  <svg class="deco d-flower-l" data-parallax="0.12" aria-hidden="true"><use href="#flower"/></svg>
+  <svg class="deco d-bow-r" data-parallax="-0.08" aria-hidden="true"><use href="#bow"/></svg>
+  <div class="hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow">Vol. <span>this year</span> · A birthday journal · Edition of one</p>
+      <h1>Happy Birthday, <em>You Wonderful Human.</em></h1>
+      <p class="lede">Another year of thinking too much, knowing random things, and being unapologetically yourself.</p>
+      <p class="hand hero-note">Yes, this entire little corner of the internet is dedicated to you. Don't get used to it.</p>
+      <p class="date-tag"><span class="date-slot">27.Des</span></p>
+    </div>
+
+    <figure class="cake-wrap" data-parallax="0.06">
+      <span class="tape" aria-hidden="true"></span>
+      <svg class="cake float" viewBox="0 0 400 430" role="img" aria-label="A two-tier birthday cake with three candles, standing on a stack of books">
+        <circle cx="200" cy="190" r="170" fill="#C8C0D8" opacity=".35"/>
+        <circle cx="200" cy="190" r="185" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="2 9"/>
+        <g><rect x="62" y="372" width="276" height="28" rx="4" fill="#75645F"/><rect x="92" y="378" width="240" height="16" fill="#F7F3ED"/>
+           <rect x="80" y="344" width="250" height="28" rx="4" fill="#B9A5B6"/><rect x="108" y="350" width="216" height="16" fill="#F7F3ED"/></g>
+        <ellipse cx="200" cy="342" rx="128" ry="12" fill="#fff"/>
+        <rect x="102" y="262" width="196" height="78" rx="10" fill="#D8B9B5"/>
+        <path d="M102 270q0-12 12-12h172q12 0 12 12v10q-14 22-28 0-14 30-28 0-14 18-28 0-14 34-28 0-14 20-28 0-14 28-28 0-14 16-28 0Z" fill="#FFF8F0"/>
+        <rect x="136" y="196" width="128" height="64" rx="10" fill="#C8C0D8"/>
+        <path d="M136 204q0-10 10-10h108q10 0 10 10v8q-11 18-21 0-11 24-21 0-11 14-22 0-11 26-21 0-11 16-22 0-11 20-21 0Z" fill="#FFF8F0"/>
+        <g fill="#FFF8F0"><circle cx="124" cy="322" r="4"/><circle cx="154" cy="322" r="4"/><circle cx="184" cy="322" r="4"/><circle cx="214" cy="322" r="4"/><circle cx="244" cy="322" r="4"/><circle cx="274" cy="322" r="4"/></g>
+        <g fill="#75645F"><rect x="162" y="146" width="8" height="48" rx="3"/><rect x="196" y="136" width="8" height="58" rx="3"/><rect x="230" y="146" width="8" height="48" rx="3"/></g>
+        <g class="flames" fill="#F2B56B"><path d="M166 122q12 15 0 22-12-7 0-22Z"/><path d="M200 110q13 17 0 24-13-7 0-24Z"/><path d="M234 122q12 15 0 22-12-7 0-22Z"/></g>
+        <g class="puffs" fill="none" stroke="#75645F" stroke-width="2"><path d="M166 140q-8-10 0-18t0-18M200 130q-8-10 0-18t0-18M234 140q-8-10 0-18t0-18"/></g>
+        <g color="#fff"><use href="#star" x="52" y="92" width="28" height="28"/><use href="#star" x="318" y="70" width="20" height="20"/><use href="#star" x="336" y="226" width="26" height="26"/></g>
+        <g color="#75645F"><use href="#flower" x="22" y="220" width="70" height="118"/><use href="#flower" x="322" y="270" width="52" height="86"/></g>
+      </svg>
+      <figcaption><button type="button" class="link-btn" id="blowBtn" aria-pressed="false">make a wish &amp; blow out the candles</button></figcaption>
+    </figure>
+  </div>
+  <a class="scroll-cue" href="#letter">There's more to discover <span aria-hidden="true">↓</span></a>
+</header>
+
+<!-- ───────── 5. LETTER ───────── -->
+<section id="letter" class="section" aria-labelledby="letter-h">
+  <p class="kicker">chapter one</p>
+  <h2 id="letter-h">A Little Message <em>for You</em></h2>
+  <div class="letter-stage reveal">
+    <div class="paper-under" aria-hidden="true"></div>
+    <article class="letter">
+      <svg class="letter-clip" aria-hidden="true"><use href="#clip"/></svg>
+      <div class="stamp" aria-label="Date stamp"><small>special delivery</small><b class="date-slot">[BIRTHDAY DATE]</b><small>✦ par avion ✦</small></div>
+      <div class="letter-body">
+        <p class="salute">Hey, birthday human!</p>
+        <p>I just wanted to take a moment to remind you that your existence deserves a little celebration.</p>
+        <p>I hope this new chapter brings you unexpected happiness, interesting discoveries, peaceful days, and countless reasons to smile.</p>
+        <p>You're always here for me and i like that bc i didn't have a sister before you.</p>
+        <p>Your care and laugh how you take your life even with hard difficulties are grateful.</p>
+        <p>I don't want to talk so much you know what you mean for me.</p>
+        <p>Happy birthday Ola. I'm genuinely glad to have a friend as you.</p>
+        <div class="sign"><span class="signature" id="signature">Your friend</span><svg aria-hidden="true"><use href="#bow"/></svg></div>
+      </div>
+      <p class="corner-note hand">p.s. no reply essay required.<br>(but I know you.)</p>
+    </article>
+  </div>
+</section>
+
+<!-- ───────── 7. WISHES ───────── -->
+<section id="wishes" class="section" aria-labelledby="wishes-h">
+  <p class="kicker">chapter two</p>
+  <h2 id="wishes-h">Little Things <em>I Wish for You</em></h2>
+  <svg class="deco d-flower-r" aria-hidden="true"><use href="#flower"/></svg>
+  <ul class="wishes">
+    <li class="w-paper reveal">I hope you meet him.</li>
+    <li class="w-float reveal">(Him) It is not necessarily him; it might be someone better than him.</li>
+    <li class="w-frame reveal">I hope you meet people who appreciate the way your mind works.</li>
+    <li class="w-ticket reveal">I hope your smile remains broad.</li>
+    <li class="w-big reveal">I hope you meet someone like yourself.</li>
+    <li class="w-circle reveal">I hope you find happiness in ordinary, wonderfully unremarkable moments.</li>
+    <li class="w-paper mauve reveal">I hope your future surprises you in the best possible ways.</li>
+    <li class="w-sleep reveal">I hope you are comfortable with your life and proud of your choices. <b>Seriously.</b></li>
+    <li class="w-frame arch reveal">I hope this year gives you reasons to be proud of yourself.</li>
+    <li class="w-float wide reveal">I hope you always remember that your presence makes a difference.</li>
+  </ul>
+</section>
+
+<!-- ───────── 11. GALLERY ───────── -->
+<section id="gallery" class="section" aria-labelledby="gal-h">
+  <p class="kicker">the moodboard</p>
+  <h2 id="gal-h">A Collection <em>of Little Things.</em></h2>
+  <div class="gallery">
+    <figure class="g1 reveal"><img data-src="assets/images/sky.jpg" width="800" height="1000" alt="Illustration of a dreamy lavender sky with soft clouds"><figcaption><b>Fig. 1</b> Big smile</figcaption></figure>
+    <figure class="g2 reveal"><img data-src="assets/images/tea.jpg" width="800" height="800" alt="Illustration of a cup of tea with blossoms and cookies"><figcaption><b>Fig. 2</b> Simple Ola</figcaption></figure>
+    <figure class="g3 reveal"><img data-src="assets/images/books.jpg" width="900" height="700" alt="Illustration of stacked books, an open notebook and round glasses"><figcaption><b>Fig. 3</b>Hmmmm</figcaption></figure>
+    <figure class="g4 reveal"><img data-src="assets/images/flowers.jpg" width="800" height="1000" alt="Illustration of vintage flowers in a lilac vase"><figcaption><b>Fig. 4</b> flowers that require no upkeep</figcaption></figure>
+    <figure class="g5 reveal"><img data-src="assets/images/night-sky.jpg" width="1200" height="750" alt="Illustration of a peaceful night sky with a crescent moon and one lit window"><figcaption><b>Fig. 5</b> Haaaa</figcaption></figure>
+    <figure class="g6 reveal"><img data-src="assets/images/candlelight.jpg" width="800" height="1000" alt="Illustration of three lit candles and fallen petals"><figcaption><b>Fig. 6</b> Hemm</figcaption></figure>
+    <figure class="g7 reveal"><img data-src="assets/images/cake.jpg" width="800" height="900" alt="Illustration of a two-tier birthday cake with flowers"><figcaption><b>Fig. 7</b> quiet, in candle form</figcaption></figure>
+    <figure class="g8 reveal"><img data-src="assets/images/details.jpg" width="800" height="820" alt="Illustration of a letter, envelope, snapshot, paper clip and ribbon"><figcaption><b>Fig. 8</b> the official cake</figcaption></figure>
+  </div>
+</section>
+
+<!-- ───────── 13. FINALE ───────── -->
+<section id="finale" class="section night finale" aria-labelledby="fin-h">
+  <div class="sparkfield dense" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+  <h2 id="fin-h" class="reveal">And Just Like That... <em>Another Chapter Begins.</em></h2>
+  <p class="lede reveal">Here's to more discoveries, unexpected adventures, good conversations, ridiculous theories, and moments that make life feel a little more interesting.</p>
+  <svg class="fin-bow" aria-hidden="true"><use href="#bow"/></svg>
+  <p class="grand reveal">Happy Birthday.<br>Keep Being <em>Wonderfully You.</em></p>
+  <a class="btn btn-light" href="#top">Back to the Beginning ↑</a>
+  <footer><p>Made with a little creativity, a lot of thought, and absolutely no intention of making you emotional. Probably.</p></footer>
+</section>
+</main>
+
+<!-- ───────── 12. MUSIC ───────── -->
+<aside id="player" class="player" aria-label="Music player" hidden>
+  <button type="button" class="note-btn" id="playerToggle" aria-expanded="false" aria-controls="playerPanel" aria-label="Show music controls">
+    <span aria-hidden="true">♫</span><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+  <div class="player-panel" id="playerPanel" hidden>
+    <p class="track">A Little Birthday Melody<small id="trackState">solo piano</small></p>
+    <div class="controls">
+      <button type="button" id="playBtn" aria-label="Play music">▶</button>
+      <label class="vol"><span class="sr">Volume</span><input type="range" id="volume" min="0" max="1" step="0.01" value="0.55"></label>
+    </div>
+  </div>
+  <button type="button" class="mute" id="muteBtn" aria-pressed="false">Mute</button>
+</aside>
+
+<script src="js/script.js"></script>
+</body>
+</html>
